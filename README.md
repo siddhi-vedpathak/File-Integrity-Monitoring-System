@@ -1,48 +1,55 @@
 # File Integrity Monitoring System
-A Python-based File Integrity Monitoring System that monitors files using SHA-256 hashing and detects unauthorized file changes.
+This is a Python-based project that monitors files and detects changes using SHA-256 hashing. It helps identify when a file is added, modified, or deleted from the monitored folder.
+
 ## Features
 - SHA-256 file hashing
-- New file detection
-- File modification detection
-- File deletion detection
+- Detection of new files
+- Detection of modified files
+- Detection of deleted files
 - Risk-level alerts
 - Activity logging with timestamps
 - Live activity visualization using Matplotlib
 
 ## Technologies Used
 - Python
-- SHA-256 (Hashlib)
+- Hashlib (SHA-256)
 - Matplotlib
 - JSON
 - File Handling
 
 ## Project Structure
-text
+```text
 file_integrity_monitoring_system/
 │
 ├── main.py
 ├── requirements.txt
 ├── .gitignore
 └── testfiles/
-
+    └── sample.txt
+```
 ## Installation
-1. Clone this repository:
-bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-2. Open the project folder:
-bash
-cd file_integrity_monitoring_system
-3. Install dependencies:
-bash
-pip install -r requirements.txt
 
+1. Clone this repository:
+```bash
+git clone https://github.com/siddhi-vedpathak/File-Integrity-Monitoring-System.git
+```
+2. Open the project folder:
+```bash
+cd File-Integrity-Monitoring-System
+```
+3. Install the required libraries:
+```bash
+pip install -r requirements.txt
+```
 ## How to Run
-bash
+Run the following command:
+
+```bash
 python main.py
-The system creates an initial baseline of the files inside the `testfiles` folder and checks for changes every 10 seconds.
+```
+The system creates an initial baseline of the files inside the `testfiles` folder. It then checks the folder for changes every 10 seconds.
 
 ## Detection Types
-
 | Event | Risk Level |
 |---|---|
 | New File | Low |
@@ -50,7 +57,7 @@ The system creates an initial baseline of the files inside the `testfiles` folde
 | Deleted File | High |
 
 ## Output
-Detected file activities are displayed as terminal alerts, recorded in `log.txt`, and visualized through a bar chart.
+When any file change is detected, an alert is displayed in the terminal. The activity is also saved in `log.txt` with a timestamp and shown in a bar chart.
 
 ## Note
-This project is a demonstration of file integrity monitoring. It monitors the specified folder while the program is running.
+This project is developed for learning and demonstration purposes. It monitors the specified folder only while the program is running.
